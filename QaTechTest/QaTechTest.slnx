@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ApiTests/ApiTests.csproj" />
+  <Project Path="ImageIntegrationTests/IntegrationTests.csproj" />
+  <Project Path="QaTechTest/UITests.csproj" />
+</Solution>

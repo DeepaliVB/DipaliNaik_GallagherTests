@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dipalin\\source\\repos\\QaTechTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E2D812D-9C55-4EF1-8C6F-E218D5C469A4}|ImageIntegrationTests\\IntegrationTests.csproj|c:\\users\\dipalin\\source\\repos\\qatechtest\\imageintegrationtests\\imageintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E2D812D-9C55-4EF1-8C6F-E218D5C469A4}|ImageIntegrationTests\\IntegrationTests.csproj|solutionrelative:imageintegrationtests\\imageintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0F720C-4ED1-42F1-B721-5D2458988183}|ApiTests\\ApiTests.csproj|c:\\users\\dipalin\\source\\repos\\qatechtest\\apitests\\models\\imageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0F720C-4ED1-42F1-B721-5D2458988183}|ApiTests\\ApiTests.csproj|solutionrelative:apitests\\models\\imageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0F720C-4ED1-42F1-B721-5D2458988183}|ApiTests\\ApiTests.csproj|c:\\users\\dipalin\\source\\repos\\qatechtest\\apitests\\clients\\imageapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0F720C-4ED1-42F1-B721-5D2458988183}|ApiTests\\ApiTests.csproj|solutionrelative:apitests\\clients\\imageapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85D1D83-3AFA-4D3E-9AE1-CF65CB77BF2A}|QaTechTest\\UITests.csproj|c:\\users\\dipalin\\source\\repos\\qatechtest\\qatechtest\\pages\\gallerypage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85D1D83-3AFA-4D3E-9AE1-CF65CB77BF2A}|QaTechTest\\UITests.csproj|solutionrelative:qatechtest\\pages\\gallerypage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0F720C-4ED1-42F1-B721-5D2458988183}|ApiTests\\ApiTests.csproj|c:\\users\\dipalin\\source\\repos\\qatechtest\\apitests\\apitests\\imageapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0F720C-4ED1-42F1-B721-5D2458988183}|ApiTests\\ApiTests.csproj|solutionrelative:apitests\\apitests\\imageapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85D1D83-3AFA-4D3E-9AE1-CF65CB77BF2A}|QaTechTest\\UITests.csproj|c:\\users\\dipalin\\source\\repos\\qatechtest\\qatechtest\\utilities\\basetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85D1D83-3AFA-4D3E-9AE1-CF65CB77BF2A}|QaTechTest\\UITests.csproj|solutionrelative:qatechtest\\utilities\\basetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ImageResponse.cs",
+              "DocumentMoniker": "C:\\Users\\dipalin\\source\\repos\\QaTechTest\\ApiTests\\Models\\ImageResponse.cs",
+              "RelativeDocumentMoniker": "ApiTests\\Models\\ImageResponse.cs",
+              "ToolTip": "C:\\Users\\dipalin\\source\\repos\\QaTechTest\\ApiTests\\Models\\ImageResponse.cs",
+              "RelativeToolTip": "ApiTests\\Models\\ImageResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:18:33.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ImageApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\dipalin\\source\\repos\\QaTechTest\\ApiTests\\Clients\\ImageApiClient.cs",
+              "RelativeDocumentMoniker": "ApiTests\\Clients\\ImageApiClient.cs",
+              "ToolTip": "C:\\Users\\dipalin\\source\\repos\\QaTechTest\\ApiTests\\Clients\\ImageApiClient.cs",
+              "RelativeToolTip": "ApiTests\\Clients\\ImageApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:17:07.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GalleryPage.cs",
+              "DocumentMoniker": "C:\\Users\\dipalin\\source\\repos\\QaTechTest\\QaTechTest\\Pages\\GalleryPage.cs",
+              "RelativeDocumentMoniker": "QaTechTest\\Pages\\GalleryPage.cs",
+              "ToolTip": "C:\\Users\\dipalin\\source\\repos\\QaTechTest\\QaTechTest\\Pages\\GalleryPage.cs",
+              "RelativeToolTip": "QaTechTest\\Pages\\GalleryPage.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAIAxwCkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:34:58.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ImageApiTests.cs",
+              "DocumentMoniker": "C:\\Users\\dipalin\\source\\repos\\QaTechTest\\ApiTests\\ApiTests\\ImageApiTests.cs",
+              "RelativeDocumentMoniker": "ApiTests\\ApiTests\\ImageApiTests.cs",
+              "ToolTip": "C:\\Users\\dipalin\\source\\repos\\QaTechTest\\ApiTests\\ApiTests\\ImageApiTests.cs",
+              "RelativeToolTip": "ApiTests\\ApiTests\\ImageApiTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:58:04.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BaseTest.cs",
+              "DocumentMoniker": "C:\\Users\\dipalin\\source\\repos\\QaTechTest\\QaTechTest\\Utilities\\BaseTest.cs",
+              "RelativeDocumentMoniker": "QaTechTest\\Utilities\\BaseTest.cs",
+              "ToolTip": "C:\\Users\\dipalin\\source\\repos\\QaTechTest\\QaTechTest\\Utilities\\BaseTest.cs",
+              "RelativeToolTip": "QaTechTest\\Utilities\\BaseTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:55:38.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ImageIntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\dipalin\\source\\repos\\QaTechTest\\ImageIntegrationTests\\ImageIntegrationTests.cs",
+              "RelativeDocumentMoniker": "ImageIntegrationTests\\ImageIntegrationTests.cs",
+              "ToolTip": "C:\\Users\\dipalin\\source\\repos\\QaTechTest\\ImageIntegrationTests\\ImageIntegrationTests.cs",
+              "RelativeToolTip": "ImageIntegrationTests\\ImageIntegrationTests.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:54:44.102Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
